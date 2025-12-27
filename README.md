@@ -56,5 +56,5 @@ In future projects I will learn more about CSS Grid Layouts. I will also learn u
 
 ## Author
 
-- Website - [Akshat Hatwal](https://fm-coming-soon.vercel.app/)
+- Website - [Akshat Hatwal](https://theakshat.xyz/)
 - Frontend Mentor - [@Akshatoff](https://www.frontendmentor.io/profile/Akshatoff/)
